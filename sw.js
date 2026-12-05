@@ -1,1 +1,1 @@
-const K='takken-v2';self.addEventListener('install',e=>e.waitUntil(caches.open(K).then(c=>c.addAll(['./','./index.html','./app.js','./questions.js','./manifest.webmanifest']))));self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request))));
+const K='takken-v3';self.addEventListener('install',e=>e.waitUntil(caches.open(K).then(c=>c.addAll(['./','./index.html','./app.js','./questions.js','./manifest.webmanifest']))));self.addEventListener('fetch',e=>e.respondWith(fetch(e.request).catch(()=>caches.match(e.request))));
